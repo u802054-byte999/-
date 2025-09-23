@@ -1,0 +1,7 @@
+{
+  "name": "AI 數理化解題幫手",
+  "description": "拍照或上傳你的數學或化學題目，AI 將為你提供詳細的解題步驟與說明。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
